@@ -1,0 +1,9 @@
+TR
+# Harici pip paketi gerekmez; uygulama Python standart kütüphanesiyle çalışır.
+# Yalnızca kendi bilgisayarından .exe derlemek istersen aşağıdaki aracı kullanabilirsin:
+# pyinstaller
+EN
+
+# No external pip packages are required; the application runs using the Python standard library.
+# You can use the following tool to create an .exe file from your own computer, wherever you prefer:
+# PyInstaller
