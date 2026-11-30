@@ -1,0 +1,21 @@
+# Python önbellek ve derleme artıkları
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# PyInstaller çıktı ve geçici dosyaları
+build/
+dist/
+*.spec
+
+# Ortam ve yerel yapılandırma dosyaları
+.env
+.venv/
+venv/
+
+# Windows ve editör kalıntıları
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
